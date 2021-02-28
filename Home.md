@@ -5,3 +5,4 @@ This repository wiki is meant to act as a directory for all things related to Ma
 ### Directory
 
 [Tools](https://github.com/ThomasJRyan/mkdd-documentation/wiki/Tools)
+[File Formats](https://github.com/ThomasJRyan/mkdd-documentation/wiki/File-Formats)
